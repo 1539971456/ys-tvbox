@@ -1,12 +1,32 @@
 {
     "storeHouse": [
         {
-            "sourceName": "💖更新于2026,11,04💖且用且珍惜",
-            "sourceUrl": "https://cnb.cool/ayrjk/tvbox/-/git/raw/main/4gg4.json"
+            "sourceName": "💖更新于2026,12,10💖且用且珍惜",
+            "sourceUrl": "https://cnb.cool/ayrjk/tvbox/-/git/raw/main/api3.json"
+        },
+        {
+            "sourceName": "💖安忆4K源💖",
+            "sourceUrl": "https://cnb.cool/ayrjk/tvbox/-/git/raw/main/api3.json"
         },
         {
             "sourceName": "💖官网kk.yizf.vip💖",
             "sourceUrl": "https://cnb.cool/ayrjk/tvbox/-/git/raw/main/4gg4.json"
+        },
+        {
+            "sourceName": "🌟影视盒子线路🌟",
+            "sourceUrl": "https://cdn.jsdelivr.net/gh/hebijunge/tvbox-config@main/tvbox_recommended.json"
+        },
+        {
+            "sourceName": "🌟霹雳4K线路🌟",
+            "sourceUrl": "http://8.148.229.212:802/xin霹雳4K/xin4K霹雳.json"
+        },
+        {
+            "sourceName": "🌟海豚线路🌟",
+            "sourceUrl": "https://ncnc8388.github.io/xht.json"
+        },
+        {
+            "sourceName": "🌟初忆线路🌟",
+            "sourceUrl": "https://20623.kstore.space/api.json"
         },
         {
             "sourceName": "🌟影视仓线路【有广】🌟",
@@ -31,6 +51,10 @@
         {
             "sourceName": "🌟玄珠🌟",
             "sourceUrl": "https://jihulab.com/xuanzhuapp/xzys/-/raw/main/xzvip.json"
+        }, 
+        {
+            "sourceName": "🌟4KCJ线路🌟",
+            "sourceUrl": "http://332.qaz868555.top/4KCJ.json"
         }, 
         {
             "sourceName": "🌟小哥哥自建🌟",
